@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body {
+  font-family: "JetBrains Mono", monospace;
+}
+
+@theme {
+  --color-primary: #1f2937;
+  --color-background: #fafaf9;
+}
