@@ -2,7 +2,15 @@ import { Element } from "react-scroll";
 import { motion } from "motion/react";
 import { ListProjects } from "./ListProjects";
 
-const projectsData = [
+interface ProjectI {
+  title: string;
+  description: string;
+  stacks: Array<string>;
+  github?: string;
+  preview: string;
+}
+
+const projectsData: Array<ProjectI> = [
   {
     title: "Teslo Shop",
     description: "E-commerce frontend enfocado en UI y rendimiento",
@@ -35,7 +43,7 @@ export const Projects = () => {
               title={data.title}
               description={data.description}
               stackNames={data.stacks}
-              github={data.github}
+              github={data.github ?? "#"}
               preview={data.preview}
             />
           ))}
